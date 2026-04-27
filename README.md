@@ -4,6 +4,12 @@ A small **C (C11)** command-line program that reads CSS-like input from **stdin*
 
 Built with **CMake**.
 
+---
+
+![draft of the system](docs/images/preview.png)
+
+---
+
 ## What it does
 
 - Parses CSS sections (selectors + `name:value` attributes).
