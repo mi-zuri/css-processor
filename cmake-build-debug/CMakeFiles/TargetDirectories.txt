@@ -1,0 +1,3 @@
+C:/Users/micha/CLionProjects/AiSD_CSSProcessor/cmake-build-debug/CMakeFiles/AiSD_CSSProcessor.dir
+C:/Users/micha/CLionProjects/AiSD_CSSProcessor/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/micha/CLionProjects/AiSD_CSSProcessor/cmake-build-debug/CMakeFiles/rebuild_cache.dir

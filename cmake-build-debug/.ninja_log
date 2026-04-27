@@ -1,0 +1,6 @@
+# ninja log v5
+4	193	7506003824154714	build.ninja	45e1a20e9c6a05d0
+2	77	7036881973112535	CMakeFiles/AiSD_CSSProcessor.dir/src/main.c.obj	22dc4880fc394f1a
+5	76	7031253933048553	CMakeFiles/AiSD_CSSProcessor.dir/src/list.c.obj	3f50521a0c0a8e74
+86	170	7036882285180229	AiSD_CSSProcessor.exe	eb53688a623805e7
+2	86	7036882284371410	CMakeFiles/AiSD_CSSProcessor.dir/src/controllers.c.obj	2df58bdde7d5bc85
