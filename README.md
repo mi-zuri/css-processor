@@ -1,8 +1,8 @@
 # css-processor
 
-A small **C (C11)** command-line program that reads CSS-like input from **stdin**, stores it in memory, and answers queries / performs deletions via a simple command language.
+A small **C (C11)** command-line program that reads CSS-like input from **stdin**, stores it in memory, and answers queries / performs deletions via a simple command language. Built with **CMake**.
 
-Built with **CMake**.
+Improved architecture of the processor available at: https://github.com/mi-zuri/C_ini-parser
 
 ---
 
